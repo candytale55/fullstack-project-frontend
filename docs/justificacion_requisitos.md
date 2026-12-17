@@ -3,7 +3,7 @@
 ## Referencias a la documentación: 
 - [README](../README.md)
 - [Notas de desarrollo](./notas_desarrollo.md)
-- [Justificación de requisitos](./justificacion-requisitos.md)
+- [Correcciones tras el feedback](./fix_feedback.md)
 
 ## Alcance del proyecto
 
